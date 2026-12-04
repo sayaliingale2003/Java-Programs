@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+        body { background:#f4f4f4; color:#333; line-height:1.6; }
+        header { background:#222; color:white; padding:20px; text-align:center; }
+        nav a { color:white; text-decoration:none; margin:0 15px; font-weight:bold; }
+        nav a:hover { color:#ff9800; }
+        
+        .hero { background:#ff9800; color:white; text-align:center; padding:50px 20px; }
+        .hero img {
+            width:150px; height:150px; border-radius:50%;
+            border:4px solid white; object-fit:cover; margin-bottom:15px;
+        }
+        .hero h1 { font-size:35px; }
+        .btn { display:inline-block; background:#222; color:white; padding:10px 20px; text-decoration:none; border-radius:5px; margin-top:10px; }
+        
+        section { padding:40px 20px; max-width:1000px; margin:auto; }
+        h2 { text-align:center; margin-bottom:20px; }
+        
+        .about-box { background:white; padding:25px; border-radius:10px; box-shadow:0 2px 10px rgba(0,0,0,0.1); text-align:center; }
+        .about-box p { margin:10px 0; }
+        
+        .skill { margin:15px 0; }
+        .skill p { font-weight:bold; margin-bottom:5px; }
+        .bar { background:#ddd; height:20px; border-radius:10px; overflow:hidden; }
+        .bar-fill { height:100%; background:#ff9800; text-align:right; color:white; padding-right:10px; font-size:12px; line-height:20px; }
+        
+        .projects { display:flex; gap:20px; flex-wrap:wrap; justify-content:center; }
+        .card { background:white; padding:20px; border-radius:10px; width:280px; text-align:center; box-shadow:0 2px 10px rgba(0,0,0,0.1); }
+        
+        .social { text-align:center; margin-top:20px; }
+        .social a { display:inline-block; background:#222; color:white; padding:10px 20px; margin:5px; border-radius:5px; text-decoration:none; }
+        .social a:hover { background:#ff9800; }
+        
+        footer { background:#222; color:white; text-align:center; padding:20px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Your Name</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <!-- CHANGE: Put your photo link here -->
+    <img src="https://via.placeholder.com/150" alt="My Photo">
+    <h1>Hi, I'm Your Name</h1>
+    <p>Java Developer | Web Developer</p>
+    <a href="#contact" class="btn">Hire Me</a>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="about-box">
+        <!-- CHANGE: Your info here -->
+        <p><b>Name:</b> Your Full Name</p>
+        <p><b>Age:</b> 20</p>
+        <p><b>Location:</b> Pune, Maharashtra</p>
+        <p><b>Education:</b> BCA / B.Tech - 3rd Year</p>
+        <p><b>About:</b> I am a passionate Java and Web Developer. I love building projects and solving DSA problems.</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <!-- CHANGE: Change % according to your skill -->
+    <div class="skill">
+        <p>Java - 85%</p>
+        <div class="bar"><div class="bar-fill" style="width:85%">85%</div></div>
+    </div>
+    <div class="skill">
+        <p>HTML & CSS - 90%</p>
+        <div class="bar"><div class="bar-fill" style="width:90%">90%</div></div>
+    </div>
+    <div class="skill">
+        <p>JavaScript - 70%</p>
+        <div class="bar"><div class="bar-fill" style="width:70%">70%</div></div>
+    </div>
+    <div class="skill">
+        <p>DSA - 75%</p>
+        <div class="bar"><div class="bar-fill" style="width:75%">75%</div></div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Project 1</h3>
+            <p>Frequency Counter in Java</p>
+            <a href="#" class="btn">View Code</a>
+        </div>
+        <div class="card">
+            <h3>Project 2</h3>
+            <p>Prime Number Checker</p>
+            <a href="#" class="btn">View Code</a>
+        </div>
+        <div class="card">
+            <h3>Project 3</h3>
+            <p>Portfolio Website</p>
+            <a href="#" class="btn">View Code</a>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <div class="social">
+        <!-- CHANGE: Put your real links here -->
+        <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a>
+        <a href="https://instagram.com/yourusername" target="_blank">Instagram</a>
+        <a href="mailto:yourname@gmail.com">Email</a>
+    </div>
+    <p style="text-align:center; margin-top:20px;">
+        Email: yourname@gmail.com<br>
+        Phone: +91 98XXX XXXXX
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Your Name. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+public class Q2{
+public static void main(String x[]){
+int id=1;
+Float num=10.5;
+Double num1=111.09;
+Char name="sayali";
+
+System.out.println("enter id:" id);
+System.out.println("enter id:" num);
+System.out.println("enter id:" num1);
+System.out.println("enter id:" name);
+
+}
+}
